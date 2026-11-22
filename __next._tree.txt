@@ -4,4 +4,4 @@
 :HL["/kurpati/_next/static/media/e4e47b4f5d3dfe7e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/kurpati/_next/static/css/e2b8f3a29eb00176.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"gLq6EdUE4kjGgIrK_r_qg","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"vYIu19Q8HeaLYT22N0JNS","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

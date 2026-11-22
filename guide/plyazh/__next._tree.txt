@@ -1,0 +1,11 @@
+:HL["/kurpati/_next/static/media/1fc5a77b95105241-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/kurpati/_next/static/media/838a92336778c118-s.p.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/kurpati/_next/static/media/a0ed163957d90fa1-s.p.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/kurpati/_next/static/media/e4e47b4f5d3dfe7e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/kurpati/_next/static/css/e2b8f3a29eb00176.css","style"]
+:HL["/kurpati/_next/static/css/b17d00c429fa1031.css","style"]
+:HL["/kurpati/assets/guide/plyazh.webp","image",{"fetchPriority":"high"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"plyazh","s":[]},"h":65632,"c":"$Q3"}]]
+1:[["children",{"s":"guide","h":131168,"c":"$Q2"}]]
+0:{"b":"vYIu19Q8HeaLYT22N0JNS","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
