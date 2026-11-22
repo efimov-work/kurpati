@@ -8,6 +8,7 @@ import Icon from '@/components/Icon';
 import LocationMap from '@/components/LocationMap';
 import { asset } from '@/lib/asset';
 import { FAQ, ROOMS } from '@/lib/content';
+import { buildJsonLd } from '@/lib/seo';
 
 export default function Page() {
     return (
@@ -72,6 +73,7 @@ export default function Page() {
                 <section className="contact-section" id="contact" aria-labelledby="contact-title"><div className="contact-photo"><img src={asset('/assets/images/contact.webp')} alt="Корпус Дружба среди зелени у моря" loading="lazy" decoding="async" data-parallax="0.04" /></div><div className="contact-shade" /><div className="container contact-content" data-reveal><p className="eyebrow">Позвольте себе остановиться</p><h2 id="contact-title">С чего начнётся<br /><em>ваша история?</em></h2><p>С разговора о том, как вы хотите провести<br />своё время у моря.</p><button className="button button-cream" data-request="Обратный звонок из финального блока">Перезвоните мне <Icon /></button></div><span className="contact-signature" aria-hidden="true">Курпаты</span></section>
             </main>
             <Footer /><RequestDialog /><Motion />
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(buildJsonLd()).replace(/</g, '\\u003c') }} />
         </div>
     );
 }

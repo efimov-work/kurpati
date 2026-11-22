@@ -1,10 +1,11 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import { asset } from '@/lib/asset';
 import Brand from './Brand';
 import Icon from './Icon';
 
-const LINKS = [['#place', 'О месте'], ['#experience', 'Впечатления'], ['#rooms', 'Номера'], ['#gallery', 'Галерея']];
+const LINKS = [['#place', 'О месте'], ['#experience', 'Впечатления'], ['#rooms', 'Номера'], ['#gallery', 'Галерея'], [asset('/guide/'), 'Гид']];
 
 export default function Header() {
     const [open, setOpen] = useState(false);
