@@ -6,4 +6,4 @@
 :HL["/kurpati/_next/static/css/b17d00c429fa1031.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"guide","h":96,"c":"$Q2"}]]
-0:{"b":"vYIu19Q8HeaLYT22N0JNS","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"qA5HLAnmLrXphpJv4MjMF","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
