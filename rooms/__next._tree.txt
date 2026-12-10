@@ -1,0 +1,8 @@
+:HL["/kurpati/_next/static/media/1fc5a77b95105241-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/kurpati/_next/static/media/838a92336778c118-s.p.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/kurpati/_next/static/media/a0ed163957d90fa1-s.p.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/kurpati/_next/static/media/e4e47b4f5d3dfe7e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/kurpati/_next/static/css/44d0fc1e11636a0e.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"section","t":"d","k":"rooms","s":["_not-found","_global-error","guide","icon.svg","manifest.webmanifest","materials","privacy","robots.txt","site-map","sitemap.xml"]},"h":65632,"c":"$Q2"}]]
+0:{"b":"2srhfrZdx0vR0wSsiAYe4","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}

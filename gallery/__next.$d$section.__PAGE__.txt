@@ -1,0 +1,49 @@
+1:"$Sreact.fragment"
+2:"static/chunks/500-fc3b64d9ff4a32a7.js"
+3:"static/chunks/app/layout-2a072ea71061194b.js"
+4:I[4635,["500","$2","177","$3"],"default"]
+5:I[7121,[],""]
+6:I[4581,[],""]
+7:"static/chunks/app/%5Bsection%5D/page-5b8f99dc6772bf81.js"
+8:I[8500,["500","$2","910","$7"],""]
+9:I[7793,["500","$2","177","$3"],"default"]
+a:I[9484,["500","$2","177","$3"],"default"]
+11:"$Sreact.view_transition"
+12:I[5203,["500","$2","910","$7"],"default"]
+13:I[484,[],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[484,[],"$17"]
+19:"MetadataBoundary"
+1a:I[484,[],"$19"]
+:HL["/kurpati/_next/static/css/44d0fc1e11636a0e.css","style"]
+c:X
+f:X
+f:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$11",null,{"name":"kurpati-page","share":"route-page","enter":"route-page","exit":"route-page","default":"none","children":["$","main",null,{"id":"main","className":"inner-page","children":[["$","div",null,{"className":"container editorial-intro","children":[["$","nav",null,{"className":"breadcrumbs","aria-label":"Хлебные крошки","children":[["$","$L8",null,{"href":"/","children":"Главная"}],["$","span",null,{"aria-current":"page","children":"Галерея"}]]}],["$","h1",null,{"children":"Фотографии Курпат"}],["$","p",null,{"children":"Архивные фотографии побережья, корпуса «Дружба» и интерьеров."}]]}],["$","$L12",null,{}]]}]}],null,["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$c"}}]]
+d:[["children",{"s":{"n":"section","t":"d","k":"gallery","s":["_not-found","_global-error","guide","icon.svg","manifest.webmanifest","materials","privacy","robots.txt","site-map","sitemap.xml"]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@e","v":"$f","s":"$c"},"c":"$Q10"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/kurpati/_next/static/css/44d0fc1e11636a0e.css","precedence":"next"}]],["$","html",null,{"lang":"ru","className":"__variable_5a8e6d __variable_ef09bb","children":["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main","children":"К содержимому"}],["$","$L4",null,{}],["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","footer",null,{"className":"footer","children":[["$","div",null,{"className":"container footer-main","children":[["$","$L8",null,{"className":"brand","href":"/","aria-label":"Курпаты, на главную","children":[["$","svg",null,{"viewBox":"0 0 52 52","fill":"none","aria-hidden":"true","children":[["$","circle",null,{"cx":"26","cy":"26","r":"22","stroke":"currentColor","strokeWidth":"1.1"}],["$","circle",null,{"cx":"26","cy":"26","r":"15","stroke":"currentColor","strokeWidth":"1.1"}],["$","path",null,{"d":"m26 4 8 13 14 9-14 9-8 13-8-13L4 26l14-9L26 4Z","stroke":"currentColor","strokeWidth":"1.1"}],["$","circle",null,{"cx":"26","cy":"26","r":"4","stroke":"currentColor","strokeWidth":"1.1"}]]}],["$","span",null,{"children":"Курпаты"}]]}],["$","address",null,{"children":"Курпаты, Алупкинское шоссе, 12"}],["$","nav",null,{"className":"footer-nav","aria-label":"Разделы сайта","children":[["$","$L8","/",{"href":"/","children":"Главная"}],["$","$L8","/complex",{"href":"/complex","children":"О комплексе"}],["$","$L8","/rooms",{"href":"/rooms","children":"Номера и пляж"}],["$","$L8","/gallery",{"href":"/gallery","children":"Галерея"}],["$","$L8","/location",{"href":"/location","children":"Как добраться"}],["$","$L8","/guide",{"href":"/guide","children":"Гид"}],["$","$L8","/contacts",{"href":"/contacts","children":"Контакты"}]]}]]}],["$","div",null,{"className":"container footer-bottom","children":[["$","p",null,{"children":["© ",2026," Курпаты"]}],["$","$L8",null,{"href":"/site-map","children":"Карта сайта"}],["$","$L8",null,{"href":"/privacy","children":"Персональные данные"}],["$","$L8",null,{"href":"/materials","children":"Источники и фотографии"}]]}]]}],["$","$L9",null,{}],["$","$La",null,{}]]}]}]]}],"p":"$@b","v":null,"s":"$c"},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#173e4a"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Фотографии Курпат | Курпаты"}],["$","meta","1",{"name":"description","content":"Архивные фотографии побережья, корпуса «Дружба» и интерьеров."}],["$","meta","2",{"name":"application-name","content":"Курпаты"}],["$","link","3",{"rel":"manifest","href":"/kurpati/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"index, follow"}],["$","meta","5",{"name":"googlebot","content":"index, follow, max-image-preview:large"}],["$","link","6",{"rel":"canonical","href":"https://efimov-work.github.io/kurpati/gallery/"}],["$","meta","7",{"name":"format-detection","content":"telephone=no"}],["$","meta","8",{"property":"og:title","content":"Фотографии Курпат"}],["$","meta","9",{"property":"og:description","content":"Архивные фотографии побережья, корпуса «Дружба» и интерьеров."}],["$","meta","10",{"property":"og:url","content":"https://efimov-work.github.io/kurpati/gallery/"}],["$","meta","11",{"property":"og:site_name","content":"Курпаты"}],["$","meta","12",{"property":"og:locale","content":"ru_RU"}],["$","meta","13",{"property":"og:image","content":"https://efimov-work.github.io/kurpati/assets/images/og.webp"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27"]}]}],null]}],"$L28"]}],"p":"$@29","v":null,"s":"$c"}},"a":"$@2a","u":"$@2b","b":"2srhfrZdx0vR0wSsiAYe4"}
+2c:I[6869,[],"IconMark"]
+15:null
+1b:["$","meta","14",{"property":"og:image:width","content":"1200"}]
+1c:["$","meta","15",{"property":"og:image:height","content":"630"}]
+1d:["$","meta","16",{"property":"og:image:alt","content":"Корпус «Дружба» над Чёрным морем"}]
+1e:["$","meta","17",{"property":"og:type","content":"website"}]
+1f:["$","meta","18",{"name":"twitter:card","content":"summary_large_image"}]
+20:["$","meta","19",{"name":"twitter:title","content":"Фотографии Курпат"}]
+21:["$","meta","20",{"name":"twitter:description","content":"Архивные фотографии побережья, корпуса «Дружба» и интерьеров."}]
+22:["$","meta","21",{"name":"twitter:image","content":"https://efimov-work.github.io/kurpati/assets/images/og.webp"}]
+23:["$","meta","22",{"name":"twitter:image:alt","content":"Корпус «Дружба» над Чёрным морем"}]
+24:["$","meta","23",{"name":"twitter:image:width","content":"1200"}]
+25:["$","meta","24",{"name":"twitter:image:height","content":"630"}]
+26:["$","link","25",{"rel":"icon","href":"/kurpati/icon.svg?e989584f44d5293c","type":"image/svg+xml","sizes":"any"}]
+27:["$","$L2c","26",{}]
+28:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+2b:true
+c:C
+2a:0
+e:"$undefined"
+b:"$undefined"
+29:"$undefined"
+16:"$undefined"
