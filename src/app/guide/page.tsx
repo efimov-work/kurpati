@@ -1,3 +1,4 @@
+import PageMain from '@/components/PageMain';
 import Link from 'next/link';
 import { asset } from '@/lib/asset';
 import { articlePath, guideGroups, GUIDE_DESCRIPTION, GUIDE_PATH, GUIDE_TITLE } from '@/lib/guide';
@@ -7,7 +8,7 @@ export const metadata = guideMetadata(GUIDE_PATH, GUIDE_TITLE, GUIDE_DESCRIPTION
 
 export default function GuidePage() {
     return (
-        <main className="container guide-page" id="guide-main">
+        <PageMain className="container guide-page inner-page">
             <nav className="guide-breadcrumbs" aria-label="Хлебные крошки"><a href={asset('/')}>Главная</a><span aria-current="page">Гид</span></nav>
             <header className="guide-intro">
                 <h1>Гид по Курпатам<br /><em>и корпусу «Дружба»</em></h1>
@@ -29,6 +30,6 @@ export default function GuidePage() {
                     </div>
                 </section>
             ))}
-        </main>
+        </PageMain>
     );
 }

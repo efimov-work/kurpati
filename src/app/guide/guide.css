@@ -1,29 +1,9 @@
-.guide-header {
-    position: sticky;
-    inset-block-start: 0;
-    z-index: 20;
-    color: var(--cream);
-    background: var(--navy);
-}
-
-.guide-header .container {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 18px;
-    min-height: 84px;
-}
-
-.guide-header nav, .guide-breadcrumbs {
+.guide-breadcrumbs {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
     gap: 8px 19px;
 }
-
-.guide-header nav { font-size: 15px; }
-.guide-header a:focus-visible { outline-color: var(--blue); }
-.guide-header nav a:hover { text-decoration: underline; text-underline-offset: .25em; }
 .guide-page { padding-block: 38px 100px; }
 .guide-breadcrumbs { color: #536b69; font-size: 14px; }
 .guide-breadcrumbs a { text-decoration: underline; text-underline-offset: .23em; }
@@ -111,12 +91,18 @@
 .guide-figure a, .guide-sources a, .guide-related a { text-decoration: underline; text-underline-offset: .21em; }
 
 @media (max-width: 520px) {
-    .guide-header .container { min-height: 69px; gap: 10px; }
-    .guide-header .brand { gap: 7px; }
-    .guide-header .brand svg { width: 34px; height: 34px; }
-    .guide-header .brand > span { font-size: 24px; }
-    .guide-header .brand small { display: none; }
-    .guide-header nav { gap: 10px; font-size: 14px; }
     .guide-page { padding-block: 23px 62px; }
     .guide-group { margin-block-start: 43px; }
 }
+
+.guide-copy [id] { scroll-margin-top: 12px; }
+.guide-contents, .guide-checklist {
+    padding: clamp(15px, 4vw, 27px);
+    background: #edece3;
+    border: 1px solid var(--line);
+}
+.guide-contents { margin-block-end: 29px; }
+.guide-contents ul, .guide-checklist ul { padding-inline-start: 20px; margin-block: 0; }
+.guide-contents li + li, .guide-checklist li + li { margin-block-start: 7px; }
+.guide-contents a { text-decoration: underline; text-underline-offset: .21em; }
+.guide-contact-link { margin-block-start: 26px; }

@@ -1,8 +1,13 @@
 import type { Metadata, Viewport } from 'next';
+import Header from '@/components/Header';
+import Footer from '@/components/Footer';
+import Motion from '@/components/Motion';
+import RequestDialog from '@/components/RequestDialog';
 import localFont from 'next/font/local';
 import { absolute, DESCRIPTION, KEYWORDS, NOINDEX, SITE_NAME, siteOrigin, siteUrl, TITLE } from '@/lib/seo';
 import './globals.css';
 import './responsive.css';
+import './site.css';
 
 const body = localFont({ src: [{ path: '../fonts/circe.woff2', weight: '400' }, { path: '../fonts/circe_bold.woff2', weight: '700' }], variable: '--font-body', display: 'swap' });
 const display = localFont({ src: [{ path: '../fonts/Stapel-Light.ttf', weight: '300' }, { path: '../fonts/Stapel-Medium.ttf', weight: '500' }], variable: '--font-display', display: 'swap' });
@@ -24,5 +29,16 @@ export const metadata: Metadata = {
 export const viewport: Viewport = { width: 'device-width', initialScale: 1, themeColor: '#173e4a' };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-    return <html lang="ru" className={`${body.variable} ${display.variable}`}><body>{children}</body></html>;
+    return (
+        <html lang="ru" className={`${body.variable} ${display.variable}`}>
+            <body>
+                <a className="skip-link" href="#main">К содержимому</a>
+                <Header />
+                {children}
+                <Footer />
+                <RequestDialog />
+                <Motion />
+            </body>
+        </html>
+    );
 }

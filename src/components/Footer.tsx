@@ -1,13 +1,23 @@
-import { asset } from '@/lib/asset';
+import Link from 'next/link';
+import { primaryNavigation } from '@/lib/navigation';
 import Brand from './Brand';
-import Icon from './Icon';
 
 export default function Footer() {
     return (
         <footer className="footer">
-            <div className="container footer-main"><Brand /><div><p>Южный берег Крыма</p><address>Курпаты, Алупкинское шоссе, 12</address></div><a href="#top" className="back-to-top">Вернуться к началу <Icon /></a></div>
-            <div className="container footer-bottom"><p>© {new Date().getFullYear()} Курпаты</p><a href={asset('/privacy/')}>Персональные данные</a><a href={asset('/materials/')}>О материалах</a><a href={asset('/guide/')}>Гид</a><p>Время быть у моря</p></div>
-            <div className="container footer-notice"><p>Предварительная презентация комплекса. Используются архивные фотографии. Приём гостей, актуальное состояние номеров и состав услуг требуют подтверждения. Возможность отдыха уточняется у представителя.</p></div>
+            <div className="container footer-main">
+                <Brand />
+                <address>Курпаты, Алупкинское шоссе, 12</address>
+                <nav className="footer-nav" aria-label="Разделы сайта">
+                    {primaryNavigation.map(({ path, label }) => <Link key={path} href={path}>{label}</Link>)}
+                </nav>
+            </div>
+            <div className="container footer-bottom">
+                <p>© {new Date().getFullYear()} Курпаты</p>
+                <Link href="/site-map">Карта сайта</Link>
+                <Link href="/privacy">Персональные данные</Link>
+                <Link href="/materials">Источники и фотографии</Link>
+            </div>
         </footer>
     );
 }

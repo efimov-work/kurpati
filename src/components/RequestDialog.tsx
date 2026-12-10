@@ -83,10 +83,8 @@ export default function RequestDialog() {
     return (
         <dialog className="request-dialog" ref={dialog} aria-labelledby="request-title" onKeyDown={event => { if (event.key === 'Escape') { event.preventDefault(); dialog.current?.close(); } }} onClick={event => { if (event.target === event.currentTarget) { const rect = event.currentTarget.getBoundingClientRect(); if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.current?.close(); } }}>
             <button className="dialog-close circle-button" aria-label="Закрыть форму" onClick={() => dialog.current?.close()}><Icon name="close" /></button>
-            <div className="dialog-ornament" aria-hidden="true"><span /><span /><span /></div>
-            <p className="eyebrow">Заказать обратный звонок</p>
-            <h2 id="request-title">Ваше время<br /><em>у моря</em></h2>
-            <p className="dialog-description">Оставьте имя и телефон. Мы свяжемся с вами и ответим на вопросы об отдыхе.</p>
+            <h2 id="request-title">Обратный звонок</h2>
+            <p className="dialog-description">Оставьте имя и номер телефона.</p>
             <form onSubmit={submit} aria-describedby="request-status">
                 <label>Как к вам обращаться<input name="name" placeholder="Ваше имя" autoComplete="given-name" required maxLength={80} onInput={event => event.currentTarget.setCustomValidity('')} /></label>
                 <label>Номер телефона<input name="phone" type="tel" inputMode="tel" placeholder="+7 (___) ___-__-__" autoComplete="tel" required maxLength={25} onInput={event => event.currentTarget.setCustomValidity('')} /></label>

@@ -67,6 +67,10 @@ export const guideSources = {
         "name": "OpenStreetMap. Побережье у Курпат",
         "url": "https://www.openstreetmap.org/#map=15/44.4455/34.1337"
     },
+    "realtyInfo": {
+        "name": "Госуслуги Дом. Сведения об объекте недвижимости",
+        "url": "https://cdn.dom.gosuslugi.ru/webhelp/new/topics/mobapp/realty/info/t_info_view-mobapp.html"
+    },
     "YaltaMap": {
         "name": "OpenStreetMap. Набережная Ленина в Ялте",
         "url": "https://www.openstreetmap.org/way/337150007"

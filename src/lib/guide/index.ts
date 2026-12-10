@@ -22,6 +22,7 @@ export type GuideArticle = {
     sources: (keyof typeof guideSources)[];
     related: string[];
     image?: GuideImage;
+    checklist?: { title: string; points: string[] };
 };
 
 export type GuideGroup = {

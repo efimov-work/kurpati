@@ -1,8 +1,10 @@
 'use client';
 
+import { usePathname } from 'next/navigation';
 import { useEffect } from 'react';
 
 export default function Motion() {
+    const pathname = usePathname();
     useEffect(() => {
         const reduced = matchMedia('(prefers-reduced-motion: reduce)');
         const elements = [...document.querySelectorAll<HTMLElement>('[data-reveal]')];
@@ -38,6 +40,6 @@ export default function Motion() {
         update();
         document.documentElement.classList.add('motion-ready');
         return () => { observer.disconnect(); removeEventListener('scroll', update); removeEventListener('resize', update); reduced.removeEventListener('change', change); cancelAnimationFrame(frame); };
-    }, []);
+    }, [pathname]);
     return null;
 }

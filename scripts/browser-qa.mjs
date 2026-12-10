@@ -29,6 +29,16 @@ async function evaluate(expression) {
     if (result.exceptionDetails) throw new Error(JSON.stringify(result.exceptionDetails));
     return result.result?.value;
 }
+
+async function navigate(path) {
+    await send('Page.navigate', { url: new URL(path, site).href });
+    for (let attempt = 0; attempt < 60; attempt++) {
+        if (await evaluate(`location.pathname === ${JSON.stringify(path)} && document.readyState === "complete" && document.documentElement.classList.contains("motion-ready")`)) return;
+        await pause(100);
+    }
+    throw new Error(`Could not open ${path}`);
+}
+
 async function viewport(width, height = 960) {
     await send('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 1, mobile: false });
     await pause(180);
@@ -105,8 +115,15 @@ try {
     await send('Input.dispatchKeyEvent', { type: 'keyUp', key: 'Escape', code: 'Escape' });
     await pause(100);
     check(await evaluate('!document.querySelector(".request-dialog").open'), 'Escape closes callback');
+    await evaluate('document.querySelector(".menu-toggle").click()');
+    await evaluate(`document.querySelector('.mobile-nav a[href="/location"]')?.click()`);
+    for (let attempt = 0; attempt < 50; attempt++) {
+        if (await evaluate('location.pathname === "/location" && Boolean(document.querySelector(".map-viewport"))')) break;
+        await pause(100);
+    }
+    check(await evaluate('location.pathname === "/location" && !document.querySelector(".mobile-nav")'), 'mobile navigation opens section and closes menu');
     await evaluate('document.querySelector(".map-viewport").scrollIntoView({behavior:"instant",block:"center"})');
-    await pause(800);
+    await pause(750);
     check(await evaluate('document.querySelector(".map-base").naturalWidth === 1400 && document.querySelectorAll(".map-marker").length === 4'), 'geographic map and four landmarks loaded');
     check(await evaluate('(() => {const v=document.querySelector(".map-viewport"),p=document.querySelector(".map-marker-kurpati");const a=v.getBoundingClientRect(),b=p.getBoundingClientRect();return b.left>=a.left && b.right<=a.right;})()'), 'Kurpati marker visible on mobile');
     await screenshot('mobile-map.png');
@@ -114,32 +131,26 @@ try {
     check(await evaluate('document.querySelector(".map-viewport").scrollLeft>0 && document.documentElement.scrollWidth<=innerWidth'), 'map pans inside mobile viewport');
     await evaluate('document.querySelector(".map-viewport").scrollLeft=0');
     await viewport(1440, 1000);
-    await evaluate('document.querySelector(".map-viewport").scrollIntoView({behavior:"instant",block:"center"})');
-    await pause(500);
     await screenshot('desktop-map.png');
     check(await evaluate('(() => { const m=document.querySelector(".map-marker-yalta");return m.href.includes("34.1658018,44.4941432"); })()'), 'landmark link uses verified promenade coordinates');
-    await evaluate('document.querySelector("#experience").scrollIntoView({behavior:"instant"})');
-    await pause(700);
-    await evaluate('document.querySelector("#experience-tab-2").click()');
-    await pause(750);
-    check(await evaluate('document.querySelector("#experience-tab-2").getAttribute("aria-selected") === "true" && document.querySelector(".experience-description h3").textContent.includes("истории")'), 'experience tab changes image and text');
-    await screenshot('desktop-experience.png');
-    await evaluate('document.querySelector("#gallery").scrollIntoView({behavior:"instant"})');
-    await pause(900);
-    await evaluate('document.querySelector(".gallery-card").click()');
-    await pause(300);
+
+    await navigate('/gallery');
+    await evaluate('document.querySelector(".gallery-card").focus();document.querySelector(".gallery-card").click()');
     check(await evaluate('document.querySelector(".lightbox").open'), 'photo lightbox opens');
     await send('Input.dispatchKeyEvent', { type: 'keyDown', key: 'ArrowRight', code: 'ArrowRight' });
-    await pause(180);
-    check(await evaluate('document.querySelector(".lightbox figcaption").textContent.includes("Другой взгляд")'), 'gallery keyboard navigation');
-    await evaluate('document.querySelector(".lightbox").close()');
-    await evaluate('document.querySelector(".faq details").open=true;document.querySelector(".faq").scrollIntoView({behavior:"instant"})');
-    await pause(600);
-    await screenshot('desktop-faq.png');
-    await evaluate('document.querySelector(".contact-section").scrollIntoView({behavior:"instant",block:"center"})');
-    await pause(400);
-    await screenshot('desktop-contact.png');
-    check(await evaluate('(() => {const e=document.querySelector(".contact-signature"),r=e.getBoundingClientRect(),s=e.parentElement.getBoundingClientRect();return e.textContent==="Курпаты" && r.right<=s.right && r.bottom<=s.bottom && r.left>=s.left;})()'), 'Kurpati signature is fully visible');
+    await pause(120);
+    check(await evaluate('document.querySelector(".lightbox figcaption").textContent.includes("Корпус с высоты")'), 'gallery keyboard navigation');
+    await send('Input.dispatchKeyEvent', { type: 'keyDown', key: 'Escape', code: 'Escape' });
+    await pause(120);
+    check(await evaluate('!document.querySelector(".lightbox").open && document.activeElement.classList.contains("gallery-card")'), 'gallery restores focus');
+    await navigate('/contacts');
+    await evaluate('document.querySelector(".contacts-faq details").open=true');
+    check(await evaluate('document.querySelector(".contacts-faq details[open] .faq-answer").textContent.length > 0'), 'contact FAQ expands');
+    await navigate('/site-map');
+    check(await evaluate(`document.querySelectorAll('.site-map-grid a[href^="/guide/"]').length === 31`), 'visible sitemap lists every article');
+    await navigate('/guide/kupit-kvartiru-v-kurpatakh');
+    check(await evaluate('document.querySelector(".guide-checklist li") && document.querySelector(".guide-sources li")'), 'property information includes sources and a checklist');
+    await navigate('/');
     await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'reduce' }] });
     await pause(100);
     check(await evaluate('document.getAnimations().filter(a=>a.playState==="running").length===0'), 'reduced motion disables animation');

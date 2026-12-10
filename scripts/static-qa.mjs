@@ -32,11 +32,12 @@ try {
     check(resources.length > 10, 'page references compiled assets');
     const results = await Promise.all(resources.map(async resource => ({ resource, status: (await fetch(`${origin}${resource}`)).status })));
     check(results.every(result => result.status === 200), `all ${results.length} referenced resources resolve`);
-    for (const file of ['sitemap.xml', 'robots.txt', 'manifest.webmanifest', 'privacy/', 'materials/', 'assets/images/og.webp']) {
+    for (const file of ['sitemap.xml', 'robots.txt', 'manifest.webmanifest', 'complex/', 'rooms/', 'gallery/', 'location/', 'contacts/', 'site-map/', 'guide/kupit-kvartiru-v-kurpatakh/', 'privacy/', 'materials/', 'assets/images/og.webp']) {
         check((await fetch(`${origin}${prefix}/${file}`)).ok, `${file} resolves`);
     }
     const sitemap = await (await fetch(`${origin}${prefix}/sitemap.xml`)).text();
     check(sitemap.includes('https://efimov-work.github.io/kurpati/'), 'sitemap uses project origin and path');
+    check(sitemap.includes('/kurpati/site-map/') && sitemap.includes('/kurpati/guide/kupit-kvartiru-v-kurpatakh/'), 'sitemap covers new sections and articles');
     check(html.includes('Отправка заявок пока не подключена'), 'static form shows demo status');
     check((await fetch(`${origin}${prefix}/api/lead`)).status === 404, 'static site has no server callback endpoint');
     await stat(path.join(directory, '.nojekyll'));
