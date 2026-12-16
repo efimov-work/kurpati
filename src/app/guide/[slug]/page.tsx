@@ -54,12 +54,12 @@ export default async function GuideArticlePage({ params }: Props) {
                 {image && (
                     <figure className="guide-figure">
                         <img src={asset(image.path)} alt={image.alt} width={image.width} height={image.height} fetchPriority="high" />
-                        <figcaption>Архивный снимок{image.year ? `, ${image.year} год` : ''}. <a href={image.source}>{image.author}, источник</a>. <a href={image.licenseUrl}>{image.license}</a>. Размер адаптирован для сайта.</figcaption>
+                        <figcaption>Архивный снимок{image.year ? `, ${image.year} год` : ''}. <a href={image.source}>{image.author}, источник</a>. <a href={image.licenseUrl}>{image.license}</a>. Размер адаптирован для сайта.</figcaption>
                     </figure>
                 )}
                 <div className="guide-copy">
                     <nav className="guide-contents" aria-label="Содержание статьи">
-                        <h2>В статье</h2>
+                        <h2>В статье</h2>
                         <ul>
                             {article.sections.map(({ title }, index) => <li key={title}><a href={`#section-${index + 1}`}>{title}</a></li>)}
                             {article.checklist && <li><a href="#checklist">{article.checklist.title}</a></li>}

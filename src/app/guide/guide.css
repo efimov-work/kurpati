@@ -16,7 +16,7 @@
 .guide-intro h1 {
     font-size: clamp(39px, 5.7vw, 82px);
     line-height: 1.09;
-    letter-spacing: -.05em;
+    letter-spacing: -.028em;
     overflow-wrap: anywhere;
 }
 
@@ -26,22 +26,91 @@
     margin-block-start: 20px;
 }
 
+.guide-controls {
+    display: grid;
+    gap: 16px;
+    margin-bottom: 12px;
+}
+
+.guide-search-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 12px 24px;
+}
+
+.guide-search-wrap {
+    display: grid;
+    gap: 6px;
+    flex: 1 1 320px;
+    max-width: 520px;
+}
+
+.guide-search-label {
+    font-size: 13px;
+    color: #536b69;
+}
+
+.guide-search-wrap input {
+    width: 100%;
+    min-height: 46px;
+    padding: 10px 14px;
+    border: 1px solid #a8bbb8;
+    border-radius: 3px;
+    background: #faf8f2;
+    color: var(--ink);
+    font-size: 16px;
+    outline: none;
+    transition: border-color .2s;
+}
+
+.guide-search-wrap input:focus {
+    border-color: var(--navy);
+}
+
+.guide-count {
+    font-size: 14px;
+    color: #536b69;
+    font-variant-numeric: tabular-nums;
+    padding-bottom: 12px;
+}
+
 .guide-topics {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
 }
 
-.guide-topics a, .guide-category {
-    display: inline-block;
-    padding: 8px 14px;
+.guide-topics a, .guide-topics button, .guide-category {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 8px 15px;
     border: 1px solid #a8bbb8;
     border-radius: 3px;
+    background: transparent;
+    color: var(--ink);
     font-size: 14px;
+    transition: background .2s, color .2s, border-color .2s;
 }
 
 .guide-category { margin-block-end: 18px; }
-.guide-topics a:hover, .guide-category:hover { color: var(--cream); background: var(--navy); }
+.guide-topics a:hover, .guide-topics button:hover, .guide-topics button[aria-pressed='true'], .guide-category:hover {
+    color: var(--cream);
+    background: var(--navy);
+    border-color: var(--navy);
+}
+.guide-empty {
+    margin-block-start: 40px;
+    padding: 28px;
+    border: 1px solid var(--line);
+    border-radius: 3px;
+    background: #faf8f2;
+    display: grid;
+    justify-items: start;
+    gap: 16px;
+}
 .guide-group { margin-block-start: 65px; scroll-margin-block-start: 15px; }
 .guide-group h2 { font-size: clamp(30px, 4.4vw, 54px); margin-block-end: 19px; }
 

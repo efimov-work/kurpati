@@ -4,7 +4,7 @@ export const guideSources = {
         "url": "https://udprf.ru/content/imushchestvennyy-kompleks-kurpaty"
     },
     "history": {
-        "name": "Archi.ru. История и архитектура пансионата",
+        "name": "Archi.ru. История и архитектура пансионата",
         "url": "https://archi.ru/world/75380/pansionat-druzhba"
     },
     "design": {
@@ -12,7 +12,7 @@ export const guideSources = {
         "url": "https://archi.ru/projects/russia/12132/pansionat-druzhba"
     },
     "artArchive": {
-        "name": "Сеть архивов российского искусства. Книга о пансионате",
+        "name": "Сеть архивов российского искусства. Книга о пансионате",
         "url": "https://russianartarchive.net/ru/catalogue/document/L66133"
     },
     "archive": {
@@ -20,11 +20,11 @@ export const guideSources = {
         "url": "https://s-kurpaty.ru/"
     },
     "oldNotice": {
-        "name": "Архив учреждения. Сообщение от апреля 2020 года",
+        "name": "Архив учреждения. Сообщение от апреля 2020 года",
         "url": "https://s-kurpaty.ru/news/news124/"
     },
     "contacts": {
-        "name": "Архив учреждения. Адрес и контакты",
+        "name": "Архив учреждения. Адрес и контакты",
         "url": "https://s-kurpaty.ru/kontakti/"
     },
     "rooms": {
@@ -44,11 +44,11 @@ export const guideSources = {
         "url": "https://s-kurpaty.ru/rooms/room41/"
     },
     "roomTolyatti": {
-        "name": "Архив учреждения. Категория в корпусе имени Пальмиро Тольятти",
+        "name": "Архив учреждения. Категория в корпусе имени Пальмиро Тольятти",
         "url": "https://s-kurpaty.ru/rooms/room50/"
     },
     "beach": {
-        "name": "Архив учреждения. Пляж и спуск",
+        "name": "Архив учреждения. Пляж и спуск",
         "url": "https://s-kurpaty.ru/plyazh/"
     },
     "rest": {
@@ -56,27 +56,27 @@ export const guideSources = {
         "url": "https://s-kurpaty.ru/otdih/"
     },
     "services": {
-        "name": "Архив учреждения. Инфраструктура и услуги",
+        "name": "Архив учреждения. Инфраструктура и услуги",
         "url": "https://s-kurpaty.ru/infrastruktura-i-uslugi/"
     },
     "oldPrices": {
-        "name": "Архив учреждения. Прайс 2020 года",
+        "name": "Архив учреждения. Прайс 2020 года",
         "url": "https://s-kurpaty.ru/tseni/"
     },
     "map": {
-        "name": "OpenStreetMap. Побережье у Курпат",
+        "name": "OpenStreetMap. Побережье у Курпат",
         "url": "https://www.openstreetmap.org/#map=15/44.4455/34.1337"
     },
     "realtyInfo": {
-        "name": "Госуслуги Дом. Сведения об объекте недвижимости",
+        "name": "Госуслуги Дом. Сведения об объекте недвижимости",
         "url": "https://cdn.dom.gosuslugi.ru/webhelp/new/topics/mobapp/realty/info/t_info_view-mobapp.html"
     },
     "YaltaMap": {
-        "name": "OpenStreetMap. Набережная Ленина в Ялте",
+        "name": "OpenStreetMap. Набережная Ленина в Ялте",
         "url": "https://www.openstreetmap.org/way/337150007"
     },
     "tourism": {
-        "name": "Туристический портал Крыма. Архивная справка о Курпатах",
+        "name": "Туристический портал Крыма. Архивная справка о Курпатах",
         "url": "https://travelcrimea.com/sanatorii/20200513/1093024.html"
     },
     "nest": {

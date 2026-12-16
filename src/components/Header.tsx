@@ -52,10 +52,10 @@ export default function Header() {
             <div className="header-inner">
                 <Brand />
                 <nav className="desktop-nav" aria-label="Основная навигация">{links()}</nav>
-                <button className="button button-header" data-request="Обратный звонок из шапки">Перезвоните мне <Icon /></button>
+                <button className="button button-header" data-request="Обратный звонок из шапки">Перезвоните мне <Icon /></button>
                 <button ref={toggle} className="menu-toggle" aria-expanded={open} aria-controls={open ? 'mobile-navigation' : undefined} aria-label={open ? 'Закрыть меню' : 'Открыть меню'} onClick={() => setMenuPath(open ? null : pathname)}><Icon name={open ? 'close' : 'menu'} /></button>
             </div>
-            {open && <nav className="mobile-nav" id="mobile-navigation" aria-label="Основная навигация">{links(true)}<button className="button button-blue" data-request="Обратный звонок из меню" onClick={() => setMenuPath(null)}>Перезвоните мне <Icon /></button></nav>}
+            {open && <nav className="mobile-nav" id="mobile-navigation" aria-label="Основная навигация">{links(true)}<button className="button button-blue" data-request="Обратный звонок из меню" onClick={() => setMenuPath(null)}>Перезвоните мне <Icon /></button></nav>}
         </header>
     );
 }

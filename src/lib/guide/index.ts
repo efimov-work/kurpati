@@ -32,8 +32,8 @@ export type GuideGroup = {
 };
 
 export const GUIDE_PATH = '/guide';
-export const GUIDE_TITLE = 'Гид по Курпатам и корпусу «Дружба»';
-export const GUIDE_DESCRIPTION = 'История и архитектура «Дружбы», архив номеров и пляжа, маршруты к Ялте и соседним достопримечательностям.';
+export const GUIDE_TITLE = 'Гид по Курпатам и корпусу «Дружба»';
+export const GUIDE_DESCRIPTION = 'История и архитектура «Дружбы», архив номеров и пляжа, маршруты к Ялте и соседним достопримечательностям.';
 
 export { guideGroups };
 export const guideArticles = guideGroups.flatMap(group => group.articles);

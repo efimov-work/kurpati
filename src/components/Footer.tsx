@@ -16,7 +16,7 @@ export default function Footer() {
                 <p>© {new Date().getFullYear()} Курпаты</p>
                 <Link href="/site-map">Карта сайта</Link>
                 <Link href="/privacy">Персональные данные</Link>
-                <Link href="/materials">Источники и фотографии</Link>
+                <Link href="/materials">Источники и фотографии</Link>
             </div>
         </footer>
     );

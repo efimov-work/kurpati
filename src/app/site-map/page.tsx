@@ -5,7 +5,7 @@ import { guideGroups } from '@/lib/guide';
 import { sectionMetadata } from '@/lib/guide/metadata';
 import { primaryNavigation } from '@/lib/navigation';
 
-export const metadata = sectionMetadata('/site-map', 'Карта сайта', 'Разделы сайта Курпат и все статьи гида по темам.');
+export const metadata = sectionMetadata('/site-map', 'Карта сайта', 'Разделы сайта Курпат и все статьи гида по темам.');
 
 export default function SiteMapPage() {
     return (
@@ -19,7 +19,7 @@ export default function SiteMapPage() {
                     <h2>Разделы</h2>
                     <ul className="editorial-links">
                         {primaryNavigation.map(({ path, label }) => <li key={path}><Link href={path}>{label}</Link></li>)}
-                        <li><Link href="/materials">Источники и фотографии</Link></li>
+                        <li><Link href="/materials">Источники и фотографии</Link></li>
                         <li><Link href="/privacy">Персональные данные</Link></li>
                     </ul>
                 </section>

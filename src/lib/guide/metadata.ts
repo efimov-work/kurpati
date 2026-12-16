@@ -6,7 +6,7 @@ export function guideMetadata(path: string, title: string, description: string, 
     const url = guideUrl(path);
     const socialImage = image
         ? { url: absolute(image.path), alt: image.alt, width: image.width, height: image.height }
-        : { url: absolute('/assets/images/og.webp'), alt: 'Корпус «Дружба» над Чёрным морем', width: 1200, height: 630 };
+        : { url: absolute('/assets/images/og.webp'), alt: 'Корпус «Дружба» над Чёрным морем', width: 1200, height: 630 };
     return {
         title,
         description,

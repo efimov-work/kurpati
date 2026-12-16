@@ -9,5 +9,5 @@ export default function Icon({ name = 'arrow', className = '' }: Props) {
         plus: <path d="M5 12h14M12 5v14" />,
         menu: <path d="M4 8h16M4 16h16" />
     };
-    return <svg className={`icon ${className}`} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{paths[name]}</svg>;
+    return <svg className={`icon ${className}`} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{paths[name]}</svg>;
 }

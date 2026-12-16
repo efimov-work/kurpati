@@ -52,7 +52,7 @@ export default function RequestDialog() {
         if (!form.reportValidity()) return;
         if (!LEADS_ENABLED) {
             setStatus('demo');
-            setMessage('Предварительная версия. Заявка не отправлена.');
+            setMessage('Предварительная версия. Заявка не отправлена.');
             return;
         }
         pending.current = true;
@@ -68,13 +68,13 @@ export default function RequestDialog() {
                 signal: AbortSignal.timeout(15000)
             });
             const result = await response.json().catch(() => null);
-            if (!response.ok || result?.ok !== true) throw new Error(response.status === 429 ? 'Слишком много заявок. Попробуйте позже.' : 'Не удалось отправить заявку. Попробуйте ещё раз.');
+            if (!response.ok || result?.ok !== true) throw new Error(response.status === 429 ? 'Слишком много заявок. Попробуйте позже.' : 'Не удалось отправить заявку. Попробуйте ещё раз.');
             setStatus('success');
-            setMessage('Заявка получена. Мы свяжемся с вами.');
+            setMessage('Заявка получена. Мы свяжемся с вами.');
             form.reset();
         } catch (error) {
             setStatus('error');
-            setMessage(error instanceof Error && error.name !== 'TimeoutError' ? error.message : 'Не удалось отправить заявку. Попробуйте ещё раз.');
+            setMessage(error instanceof Error && error.name !== 'TimeoutError' ? error.message : 'Не удалось отправить заявку. Попробуйте ещё раз.');
         } finally {
             pending.current = false;
         }
@@ -84,14 +84,14 @@ export default function RequestDialog() {
         <dialog className="request-dialog" ref={dialog} aria-labelledby="request-title" onKeyDown={event => { if (event.key === 'Escape') { event.preventDefault(); dialog.current?.close(); } }} onClick={event => { if (event.target === event.currentTarget) { const rect = event.currentTarget.getBoundingClientRect(); if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.current?.close(); } }}>
             <button className="dialog-close circle-button" aria-label="Закрыть форму" onClick={() => dialog.current?.close()}><Icon name="close" /></button>
             <h2 id="request-title">Обратный звонок</h2>
-            <p className="dialog-description">Оставьте имя и номер телефона.</p>
+            <p className="dialog-description">Оставьте имя и номер телефона.</p>
             <form onSubmit={submit} aria-describedby="request-status">
-                <label>Как к вам обращаться<input name="name" placeholder="Ваше имя" autoComplete="given-name" required maxLength={80} onInput={event => event.currentTarget.setCustomValidity('')} /></label>
+                <label>Как к вам обращаться<input name="name" placeholder="Ваше имя" autoComplete="given-name" required maxLength={80} onInput={event => event.currentTarget.setCustomValidity('')} /></label>
                 <label>Номер телефона<input name="phone" type="tel" inputMode="tel" placeholder="+7 (___) ___-__-__" autoComplete="tel" required maxLength={25} onInput={event => event.currentTarget.setCustomValidity('')} /></label>
                 <label className="honeypot" aria-hidden="true">Сайт<input name="website" tabIndex={-1} autoComplete="off" /></label>
-                <label className="consent"><input name="consent" type="checkbox" required /><span>Согласен на обработку персональных данных. <a href={asset('/privacy/')} target="_blank" rel="noreferrer">Подробнее</a></span></label>
+                <label className="consent"><input name="consent" type="checkbox" required /><span>Согласен на обработку персональных данных. <a href={asset('/privacy/')} target="_blank" rel="noreferrer">Подробнее</a></span></label>
                 <button className="button button-blue" type="submit" disabled={status === 'sending'}>{status === 'sending' ? 'Отправляем…' : 'Перезвоните мне'}<Icon /></button>
-                {!LEADS_ENABLED && <p className="demo-note">Предварительный просмотр. Отправка заявок пока не подключена.</p>}
+                {!LEADS_ENABLED && <p className="demo-note">Предварительный просмотр. Отправка заявок пока не подключена.</p>}
                 <p className={`form-status status-${status}`} id="request-status" role="status" aria-live="polite">{message}</p>
             </form>
             {CONTACT_PHONE && <a className="dialog-phone" href={`tel:${CONTACT_PHONE.replace(/[^\d+]/g, '')}`}>Или позвоните: {CONTACT_PHONE}</a>}

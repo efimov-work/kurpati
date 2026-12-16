@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import Motion from '@/components/Motion';
+import ChatWidget from '@/components/ChatWidget';
 import RequestDialog from '@/components/RequestDialog';
 import localFont from 'next/font/local';
 import { absolute, DESCRIPTION, KEYWORDS, NOINDEX, SITE_NAME, siteOrigin, siteUrl, TITLE } from '@/lib/seo';
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
     applicationName: SITE_NAME,
     alternates: { canonical: `${siteUrl()}/` },
     formatDetection: { telephone: false },
-    openGraph: { type: 'website', locale: 'ru_RU', siteName: SITE_NAME, url: `${siteUrl()}/`, title: TITLE, description: DESCRIPTION, images: [{ url: absolute('/assets/images/og.webp'), width: 1200, height: 630, alt: 'Корпус Дружба в Курпатах над Чёрным морем' }] },
+    openGraph: { type: 'website', locale: 'ru_RU', siteName: SITE_NAME, url: `${siteUrl()}/`, title: TITLE, description: DESCRIPTION, images: [{ url: absolute('/assets/images/og.webp'), width: 1200, height: 630, alt: 'Корпус Дружба в Курпатах над Чёрным морем' }] },
     twitter: { card: 'summary_large_image', title: TITLE, description: DESCRIPTION, images: [absolute('/assets/images/og.webp')] },
     robots: NOINDEX ? { index: false, follow: false } : { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large' } },
     verification: { google: process.env.GOOGLE_SITE_VERIFICATION || undefined, yandex: process.env.YANDEX_VERIFICATION || undefined }
@@ -32,11 +33,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     return (
         <html lang="ru" className={`${body.variable} ${display.variable}`}>
             <body>
-                <a className="skip-link" href="#main">К содержимому</a>
+                <a className="skip-link" href="#main">К содержимому</a>
                 <Header />
                 {children}
                 <Footer />
                 <RequestDialog />
+                <ChatWidget />
                 <Motion />
             </body>
         </html>

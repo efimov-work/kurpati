@@ -2,6 +2,7 @@ const STATIC_EXPORT = process.env.STATIC_EXPORT === '1';
 const BASE_PATH = (process.env.NEXT_PUBLIC_BASE_PATH || '').replace(/\/+$/, '');
 
 const nextConfig = {
+    env: { NEXT_PUBLIC_STATIC_EXPORT: STATIC_EXPORT ? '1' : '0' },
     reactStrictMode: true,
     poweredByHeader: false,
     devIndicators: false,
